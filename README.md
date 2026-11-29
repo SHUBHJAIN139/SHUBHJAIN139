@@ -18,25 +18,17 @@ margsetu/  technorazz-proctoring/  agrisaathi/  kn-trader/  jarvis/
 
 ## Projects
 
-**MargSetu** · Smart India Hackathon 2026
-Offline-first disaster navigation for North-East India. A 5-factor risk engine vetoes any route at 75 mm/h rainfall, a 4-layer SOS failover keeps alerts working with zero connectivity, and the interface runs in English, Hindi and Assamese. Built for the hackathon; no real users yet.
-`Python` `FastAPI` `Next.js`
+<img src="projects.svg" alt="Project cards for MargSetu, KN-Trader, Exam Proctoring Engine and Agrisaathi, each with a simplified animated diagram" width="100%"/>
 
-**Exam Proctoring Engine** · Technorazz 2026
-Uses cryptographic event hashing instead of video to record exam activity, and a TensorFlow model to give each session a trust score.
-`Python` `TensorFlow` `WebCrypto API`
+**MargSetu** was built for Smart India Hackathon 2026; it has no real users yet. The risk engine vetoes any route at 75 mm/h rainfall, and the interface runs in English, Hindi and Assamese.
+**Jarvis** is a Python PC controller triggered by custom hotkeys, the first project I built completely on my own.
+**TapMitra** was an NFC-based digital identity product for hotels, cafes and professionals. We built a prototype, it didn't work out, and we closed it.
 
-**Agrisaathi**
-An agentic AI system for agriculture. I chose the architecture, built it, and debugged the agent's behavior.
-`Python` `Google Agentspace` `LLMs`
+## Learning and exploring
 
-**KN-Trader**
-Scheduled GitHub Actions workflows scan EMA crossovers and send automatic daily alerts on Telegram, with an on-demand re-run. Used daily by up to 5 people.
-`Python` `GitHub Actions` `Telegram API`
+I learn by building projects and fixing what breaks. Right now I'm working on the foundations, and exploring cybersecurity and open source.
 
-**Jarvis**
-A Python PC controller triggered by custom hotkeys. The first project I built completely on my own.
-`Python`
+<img src="learning.svg" alt="Learning now: DSA in Python, ML fundamentals, RAG systems, n8n, LangChain. Exploring: cybersecurity basics, open-source contribution, real-world problem ideas. Next goals: an AI/ML internship and a first open-source contribution." width="100%"/>
 
 ## Tools
 
