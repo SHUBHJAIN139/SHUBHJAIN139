@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=1f2937&height=170&section=header&text=Shubh%20Jain&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=B.Tech%20AI%20%26%20ML%20%C2%B7%20Python%20%C2%B7%20Agentic%20AI&descSize=18&descAlignY=60" alt="Shubh Jain" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=1f2937&height=170&section=header&text=Shubh%20Jain&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=B.Tech%20AI%20and%20ML%20%C2%B7%20Python%20%C2%B7%20Agentic%20AI&descSize=18&descAlignY=60" alt="Shubh Jain" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1400&color=C8431F&center=true&vCenter=true&width=640&height=45&lines=B.Tech+AI+%26+ML+student;Building+with+Python+and+AI;KN-Trader%3A+deployed%2C+running+daily;Exploring+cybersecurity+and+open+source" alt="Typing animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1400&color=C8431F&center=true&vCenter=true&width=640&height=45&lines=B.Tech+AI+and+ML+student;Building+with+Python+and+AI;KN-Trader%3A+deployed%2C+running+daily;Exploring+cybersecurity+and+open+source" alt="Typing animation"/>
 
 [LinkedIn](https://www.linkedin.com/in/shubh-jain-2a9b79404/) · [All repositories](https://github.com/SHUBHJAIN139?tab=repositories)
 
