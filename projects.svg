@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 612" width="1000" height="612" role="img" aria-label="Four project cards: MargSetu, KN-Trader, Exam Proctoring Engine, Agrisaathi, each with a simplified animated diagram" xmlns:c2pa="http://c2pa.org/manifest">
+<defs><pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><line x1="0" y1="0" x2="0" y2="7" stroke="#1c1b19" stroke-width="1.3" opacity=".45"/></pattern></defs>
+<style>
+.ct{font:700 22px Georgia,'Times New Roman',serif;fill:#1c1b19}.cs{font:600 11px 'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace;fill:#c8431f;letter-spacing:1.2px;text-transform:uppercase}
+.cd{font:12.5px 'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace;fill:#3a3731}.cst{font:12px 'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace;fill:#6b665b}.rd{font:700 11.5px 'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace}
+.rain{opacity:0;animation:rain 9s ease-in-out infinite}@keyframes rain{0%,8%{opacity:0}22%,90%{opacity:1}97%,100%{opacity:0}}
+.prim{animation:prim 9s ease-in-out infinite}@keyframes prim{0%,44%{opacity:1}52%,92%{opacity:.14}98%,100%{opacity:1}}
+.det{stroke-dasharray:1;stroke-dashoffset:1;opacity:0;animation:det 9s ease-in-out infinite}
+@keyframes det{0%,46%{stroke-dashoffset:1;opacity:0}47%{opacity:1}68%,92%{stroke-dashoffset:0;opacity:1}97%,100%{stroke-dashoffset:0;opacity:0}}
+.r40{animation:r40 9s steps(1) infinite}@keyframes r40{0%{opacity:1}38%{opacity:0}98%{opacity:1}}
+.r82{opacity:0;animation:r82 9s steps(1) infinite}@keyframes r82{0%{opacity:0}38%{opacity:1}93%{opacity:0}}
+.ln{stroke-dasharray:1;stroke-dashoffset:1;animation:ln 8s ease-in-out infinite}
+@keyframes ln{0%{stroke-dashoffset:1}50%,93%{stroke-dashoffset:0}100%{stroke-dashoffset:1}}
+.cross{opacity:0;animation:cr 8s steps(1) infinite}@keyframes cr{0%{opacity:0}52%{opacity:1}93%{opacity:0}}
+.ring{animation:rg 1.8s ease-out infinite;transform-box:fill-box;transform-origin:center}@keyframes rg{0%{transform:scale(1);opacity:.8}100%{transform:scale(3);opacity:0}}
+.ev{opacity:0;animation:ev 8s infinite}@keyframes ev{0%{opacity:0;transform:translateX(-6px)}8%,88%{opacity:1;transform:none}96%,100%{opacity:0}}
+.bar{transform-box:fill-box;transform-origin:left;animation:bar 8s ease-in-out infinite}
+@keyframes bar{0%,25%{transform:scaleX(.03)}60%,88%{transform:scaleX(.74)}100%{transform:scaleX(.03)}}
+.n1,.n2,.n3{animation:nd 6s infinite}.n2{animation-delay:2s}.n3{animation-delay:4s}
+@keyframes nd{0%,28%{opacity:1}34%,100%{opacity:.35}}
+.note{font:11px 'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace;fill:#6b665b}
+</style>
+<g transform="translate(10,10)">
+<rect x="0" y="0" width="480" height="270" rx="6" fill="#f4efe4" stroke="#1c1b19" stroke-width="1.8"/>
+<text x="24" y="38" class="ct">MargSetu</text>
+<text x="24" y="58" class="cs">Smart India Hackathon 2026</text>
+<text x="24" y="82" class="cd">Offline-first disaster routing: 5-factor risk engine,</text><text x="24" y="100" class="cd">4-layer SOS failover, 3 languages.</text>
+<rect x="24" y="112" width="432" height="112" rx="4" fill="#ebe3d0"/>
+<g transform="translate(24,112)">
+<ellipse class="rain" cx="215" cy="56" rx="48" ry="34" fill="url(#hatch)" stroke="#1c1b19" stroke-opacity=".5" stroke-dasharray="4 4"/>
+<path class="prim" d="M30 92 C100 88 160 70 215 56 S350 30 402 20" fill="none" stroke="#1c1b19" stroke-width="3" stroke-linecap="round"/>
+<path class="det" pathLength="1" d="M30 92 C120 120 290 118 350 84 S392 40 402 20" fill="none" stroke="#c8431f" stroke-width="3.2" stroke-linecap="round"/>
+<circle cx="30" cy="92" r="6" fill="#f4efe4" stroke="#1c1b19" stroke-width="2.2"/><circle cx="402" cy="20" r="6" fill="#f4efe4" stroke="#1c1b19" stroke-width="2.2"/>
+<text x="12" y="22" class="rd r40" fill="#1c1b19">rain 40 mm/h</text><text x="12" y="22" class="rd r82" fill="#c8431f">82 mm/h &gt; 75 limit: reroute</text>
+</g>
+<text x="24" y="250" class="cst">Python · FastAPI · Next.js</text>
+</g><g transform="translate(510,10)">
+<rect x="0" y="0" width="480" height="270" rx="6" fill="#f4efe4" stroke="#1c1b19" stroke-width="1.8"/>
+<text x="24" y="38" class="ct">KN-Trader</text>
+<text x="24" y="58" class="cs">Automation · 2026</text>
+<text x="24" y="82" class="cd">Daily Telegram alerts from EMA crossover scans on</text><text x="24" y="100" class="cd">GitHub Actions. Used daily by up to 5 people.</text>
+<rect x="24" y="112" width="432" height="112" rx="4" fill="#ebe3d0"/>
+<g transform="translate(24,112)">
+<g stroke="#1c1b19" stroke-opacity=".1"><line x1="0" y1="28" x2="432" y2="28"/><line x1="0" y1="56" x2="432" y2="56"/><line x1="0" y1="84" x2="432" y2="84"/></g>
+<polyline class="ln" pathLength="1" points="30,83 80,68 120,88 170,58 210,32 250,46 300,22 350,32 430,6" fill="none" stroke="#1c1b19" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline class="ln e" pathLength="1" points="30,73 100,73 170,66 230,50 300,36 370,26 430,14" fill="none" stroke="#c8431f" stroke-width="2.6" stroke-dasharray="1" stroke-linejoin="round"/>
+<g class="cross"><circle cx="154" cy="68" r="5" fill="#c8431f"/><circle class="ring" cx="154" cy="68" r="5" fill="none" stroke="#c8431f" stroke-width="1.5"/></g>
+<text x="170" y="96" class="rd cross" fill="#c8431f">crossover → Telegram alert</text>
+<text x="12" y="16" class="rd" fill="#6b665b">price</text><text x="12" y="30" class="rd" fill="#c8431f">EMA</text>
+</g>
+<text x="24" y="250" class="cst">Python · GitHub Actions · Telegram API</text>
+</g><g transform="translate(10,300)">
+<rect x="0" y="0" width="480" height="270" rx="6" fill="#f4efe4" stroke="#1c1b19" stroke-width="1.8"/>
+<text x="24" y="38" class="ct">Exam Proctoring Engine</text>
+<text x="24" y="58" class="cs">Technorazz 2026</text>
+<text x="24" y="82" class="cd">Exam events are hashed instead of recording video;</text><text x="24" y="100" class="cd">TensorFlow gives each session a trust score.</text>
+<rect x="24" y="112" width="432" height="112" rx="4" fill="#ebe3d0"/>
+<g transform="translate(24,112)"><g class="ev" style="animation-delay:0.0s"><rect x="14" y="14" width="86" height="22" rx="3" fill="#f4efe4" stroke="#1c1b19" stroke-width="1.4"/><text x="57" y="29" text-anchor="middle" class="rd" fill="#1c1b19">event 1</text>
+<line x1="104" y1="25" x2="150" y2="25" stroke="#1c1b19" stroke-width="1.4"/><path d="M146 21 L152 25 L146 29" fill="none" stroke="#1c1b19" stroke-width="1.4"/>
+<rect x="156" y="14" width="86" height="22" rx="3" fill="#1c1b19"/><text x="199" y="29" text-anchor="middle" class="rd" fill="#f4efe4">hash 7c1e…</text></g><g class="ev" style="animation-delay:0.9s"><rect x="14" y="44" width="86" height="22" rx="3" fill="#f4efe4" stroke="#1c1b19" stroke-width="1.4"/><text x="57" y="59" text-anchor="middle" class="rd" fill="#1c1b19">event 2</text>
+<line x1="104" y1="55" x2="150" y2="55" stroke="#1c1b19" stroke-width="1.4"/><path d="M146 51 L152 55 L146 59" fill="none" stroke="#1c1b19" stroke-width="1.4"/>
+<rect x="156" y="44" width="86" height="22" rx="3" fill="#1c1b19"/><text x="199" y="59" text-anchor="middle" class="rd" fill="#f4efe4">hash a93f…</text></g><g class="ev" style="animation-delay:1.8s"><rect x="14" y="74" width="86" height="22" rx="3" fill="#f4efe4" stroke="#1c1b19" stroke-width="1.4"/><text x="57" y="89" text-anchor="middle" class="rd" fill="#1c1b19">event 3</text>
+<line x1="104" y1="85" x2="150" y2="85" stroke="#1c1b19" stroke-width="1.4"/><path d="M146 81 L152 85 L146 89" fill="none" stroke="#1c1b19" stroke-width="1.4"/>
+<rect x="156" y="74" width="86" height="22" rx="3" fill="#1c1b19"/><text x="199" y="89" text-anchor="middle" class="rd" fill="#f4efe4">hash 0d52…</text></g>
+<text x="270" y="26" class="rd" fill="#6b665b">TensorFlow trust score</text>
+<rect x="270" y="38" width="150" height="14" rx="7" fill="none" stroke="#1c1b19" stroke-width="1.4"/>
+<rect class="bar" x="272" y="40" width="146" height="10" rx="5" fill="#c8431f"/>
+<text x="270" y="76" class="rd" fill="#6b665b">per exam session</text>
+</g>
+<text x="24" y="250" class="cst">Python · TensorFlow · WebCrypto API</text>
+</g><g transform="translate(510,300)">
+<rect x="0" y="0" width="480" height="270" rx="6" fill="#f4efe4" stroke="#1c1b19" stroke-width="1.8"/>
+<text x="24" y="38" class="ct">Agrisaathi</text>
+<text x="24" y="58" class="cs">Jul 2026</text>
+<text x="24" y="82" class="cd">Agentic AI for agriculture on Google Agentspace.</text><text x="24" y="100" class="cd">Architecture, build and debugging done by me.</text>
+<rect x="24" y="112" width="432" height="112" rx="4" fill="#ebe3d0"/>
+<g transform="translate(24,112)">
+<path id="lp" d="M216 16 C300 16 330 96 216 96 C102 96 132 16 216 16 Z" fill="none" stroke="#1c1b19" stroke-opacity=".35" stroke-width="1.6" stroke-dasharray="4 5"/>
+<g class="n1"><circle cx="216" cy="16" r="9" fill="#f4efe4" stroke="#1c1b19" stroke-width="2"/></g><text x="232" y="14" class="rd" fill="#1c1b19">perceive</text>
+<g class="n2"><circle cx="306" cy="76" r="9" fill="#f4efe4" stroke="#1c1b19" stroke-width="2"/></g><text x="320" y="96" class="rd" fill="#1c1b19">reason</text>
+<g class="n3"><circle cx="126" cy="76" r="9" fill="#f4efe4" stroke="#1c1b19" stroke-width="2"/></g><text x="64" y="96" class="rd" fill="#1c1b19">act</text>
+<circle r="5" fill="#c8431f"><animateMotion dur="6s" repeatCount="indefinite"><mpath href="#lp"/></animateMotion></circle>
+<text x="216" y="60" text-anchor="middle" class="rd" fill="#6b665b">agent loop</text>
+</g>
+<text x="24" y="250" class="cst">Python · Google Agentspace · LLMs</text>
+</g>
+<text x="500" y="598" text-anchor="middle" class="note">simplified sketches of how each project works, not live data</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTozNmQ2Y2ExOC1jNzZlLTQ2YmUtOWUzZi01YjgyZGY5NWRkNmQAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaJYcRyT+UbLuhEAUqSkMRrUAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo3MGY0ZmQzYi0zYjhmLTQ0MGItOWFkOC0zYmMzNGQzZjBhMGZscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNouvHg7m0F+qxvwHtFoWEumwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggEGjYBCnGilxZHkv5zd5NOX0N6FRbpVbzi8adAaQ39pukZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaL73L0t4ufiprs0IYhqf1SsAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIN4PuJuSjGg9CI6zWMTOUXP9zcFY7e6GTd+4LNv1tVmuZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSXhZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjM2ZDZjYTE4LWM3NmUtNDZiZS05ZTNmLTViODJkZjk1ZGQ2ZC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjNjYTUyNGM2LTM3NDEtNGYwOC04NTk0LTk0NTAwYzFlODY3M3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAQaNgEKcaKXFkeS/nN3k05fQ3oVFulVvOLxp0BpDf2m6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg71iZCZrL0K42vpKLgK0EAmh81Fy/JwJVTMVG6BsSNCuiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggKGPTQbO5Dg5uTFjHIDCQVrAOLmIJoE7hG9YuSZoZYXp0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQJs/3x9kWZbgOtzJ480lbC3NIr0mQpgsvBNp3HErggaZ5vkmBq+/c3JL+tTAv9ZrP6zcBS9nKtAHZE09pQKfeG4=</c2pa:manifest></metadata></svg>
